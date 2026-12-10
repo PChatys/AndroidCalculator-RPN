@@ -60,7 +60,7 @@ The calculation logic is cleanly separated from the user interface layer (Separa
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Patrykus9371/Android_Studio_Project.git
+   git clone https://github.com/PChatys/AndroidCalculator-RPN.git
    ```
 
 2. Open the root project folder in **Android Studio** and wait for **Gradle** synchronization to finish.
